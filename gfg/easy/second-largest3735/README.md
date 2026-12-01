@@ -33,7 +33,7 @@ Explanation: The largest element of the array is 10 and the second largest eleme
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T05:41:52.308Z  
+**Submitted:** 2026-12-01T05:41:55.934Z  
 
 ```py
 class Solution:
