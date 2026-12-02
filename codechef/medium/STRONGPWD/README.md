@@ -62,12 +62,12 @@ xxxxyyzzzz
 
 ## Solution
 
-**Language:** C++  
+**Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T15:51:38.203Z  
+**Submitted:** 2026-12-02T15:51:45.782Z  
 
-```cpp
+```py
 # cook your dish here
 import sys
 
