@@ -8,6 +8,8 @@ Given an integer `x`, return `true` if `x` is a  **palindrome**, and `false` oth
 
  
 
+Original
+Python
  **Example 1:** 
 
 ```
@@ -48,9 +50,9 @@ Explanation: Reads 01 from right to left. Therefore it is not a palindrome.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 13 ms (beats 42.95%)  
-**Memory:** 12.5 MB (beats 18.76%)  
-**Submitted:** 2026-09-08T08:59:02.651Z  
+**Runtime:** 12 ms (beats 86.01%)  
+**Memory:** 12 MB (beats 75.14%)  
+**Submitted:** 2026-12-09T10:13:22.269Z  
 
 ```py
 class Solution(object):
@@ -59,11 +61,9 @@ class Solution(object):
         :type x: int
         :rtype: bool
         """
-        if x<0:
-            return False
-        
-        sol= str(x)
-        return sol == sol[::-1]
+        if x < 0:
+            print("False")
+        return str(x) == str(x)[::-1]
 ```
 
 ---
