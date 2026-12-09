@@ -4,8 +4,6 @@ class Solution(object):
         :type x: int
         :rtype: bool
         """
-        if x<0:
-            return False
-        
-        sol= str(x)
-        return sol == sol[::-1]
+        if x < 0:
+            print("False")
+        return str(x) == str(x)[::-1]
