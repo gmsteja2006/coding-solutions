@@ -61,12 +61,12 @@ So the customers leave in the order $2, 4, 1, 3$.
 
 ## Solution
 
-**Language:** Python  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:24:49.125Z  
+**Submitted:** 2026-12-09T15:25:05.732Z  
 
-```py
+```cpp
 # cook your dish here
 
 ```
