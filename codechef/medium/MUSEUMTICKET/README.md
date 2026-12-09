@@ -51,12 +51,12 @@ Output
 
 ## Solution
 
-**Language:** Python  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:23:17.133Z  
+**Submitted:** 2026-12-09T15:23:36.235Z  
 
-```py
+```cpp
 # cook your dish here
 
 ```
