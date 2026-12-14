@@ -74,12 +74,12 @@ Chef gives the box of $9$ to one child and the boxes of $4$ and $5$ to the other
 
 ## Solution
 
-**Language:** Python  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T14:56:35.769Z  
+**Submitted:** 2026-12-14T14:56:51.658Z  
 
-```py
+```cpp
 # cook your dish here
 
 ```
