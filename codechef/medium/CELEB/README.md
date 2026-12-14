@@ -98,12 +98,12 @@ The diagonal entries are $1$ but are  **ignored**. Persons $0$ and $1$ both know
 
 ## Solution
 
-**Language:** Python  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T14:58:23.773Z  
+**Submitted:** 2026-12-14T14:58:32.524Z  
 
-```py
+```cpp
 # cook your dish here
 
 ```
