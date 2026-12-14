@@ -75,12 +75,12 @@ Every letter is a vowel, so the answer is  **$5$**.
 
 ## Solution
 
-**Language:** Python  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T14:57:15.772Z  
+**Submitted:** 2026-12-14T14:57:26.212Z  
 
-```py
+```cpp
 # cook your dish here
 
 ```
