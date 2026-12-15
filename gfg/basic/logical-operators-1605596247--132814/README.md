@@ -37,30 +37,23 @@ Hence, the output is true true false false.
 
 ## Solution
 
-**Language:** C++  
+**Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T10:11:14.252Z  
+**Submitted:** 2026-12-15T10:12:24.461Z  
 
-```cpp
-#include <iostream>
-using namespace std;
+```py
+x = input().strip().lower() == "true"
+y = input().strip().lower() == "true"
 
-int main() {
-    bool x, y;
-    cin >> boolalpha >> x >> y;
-    bool p,q,r,s;
-    // code here
-    p=x &y;
-    q=x||y;
-    r=!x;
-    s=!y;
+# code here
+p = x and y
+q = x or y
+r = not x
+s = not y
+print(f"{str(p).lower()} {str(q).lower()} {str(r).lower()} {str(s).lower()}",
+      end="")
 
-    cout << (p ? "true" : "false") << " " << (q ? "true" : "false") << " "
-         << (r ? "true" : "false") << " " << (s ? "true" : "false");
-
-    return 0;
-}
 ```
 
 ---
