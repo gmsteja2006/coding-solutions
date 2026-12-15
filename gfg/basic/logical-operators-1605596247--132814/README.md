@@ -1,0 +1,68 @@
+# Logical Operators
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Basic-red)
+
+## Problem
+
+Given two boolean variables  **x**  and  **y**, perform the following logical operations:
+
+- p: Logical AND of x and y.
+- q: Logical OR of x and y.
+- r: Logical NOT of x.
+- s: Logical NOT of y.
+
+ **Examples:** 
+
+```
+Input: x = true, y = false
+Output: false true false true
+Explanation: The given logical operations are performed:
+Logical AND of x and y = false
+Logical OR of x and y = true
+Logical NOT of x = false
+Logical NOT of y = true
+Hence, the output is false true false true.
+```
+
+```
+Input: x = true, y = true
+Output: true true false false
+Explanation: The given logical operations are performed:
+Logical AND of x and y = true
+Logical OR of x and y = true
+Logical NOT of x = false
+Logical NOT of y = false
+Hence, the output is true true false false.
+```
+
+## Solution
+
+**Language:** C++  
+**Runtime:** N/A  
+**Memory:** N/A  
+**Submitted:** 2026-12-15T10:11:14.252Z  
+
+```cpp
+#include <iostream>
+using namespace std;
+
+int main() {
+    bool x, y;
+    cin >> boolalpha >> x >> y;
+    bool p,q,r,s;
+    // code here
+    p=x &y;
+    q=x||y;
+    r=!x;
+    s=!y;
+
+    cout << (p ? "true" : "false") << " " << (q ? "true" : "false") << " "
+         << (r ? "true" : "false") << " " << (s ? "true" : "false");
+
+    return 0;
+}
+```
+
+---
+
+[View on GeeksforGeeks](https://practice.geeksforgeeks.org/problems/logical-operators-1605596247--132814/1)
