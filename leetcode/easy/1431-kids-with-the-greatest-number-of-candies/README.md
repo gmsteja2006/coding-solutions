@@ -58,9 +58,9 @@ Output: [true,false,true]
 ## Solution
 
 **Language:** Python  
-**Runtime:** 1 ms (beats 24.40%)  
-**Memory:** 19.2 MB (beats 61.07%)  
-**Submitted:** 2026-12-27T16:53:59.068Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 19.3 MB (beats 26.33%)  
+**Submitted:** 2026-12-27T17:06:40.046Z  
 
 ```py
 class Solution:
