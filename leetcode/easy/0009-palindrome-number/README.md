@@ -4,7 +4,7 @@
 
 ## Problem
 
-Given an integer `x`, return `true` if `x` is a  **palindrome**, and `false` otherwise.
+Given an integer `x`, return `true` if `x` is a **palindrome**, and `false` otherwise.
 
  
 
@@ -41,18 +41,18 @@ Explanation: Reads 01 from right to left. Therefore it is not a palindrome.
 
  **Constraints:** 
 
-- -231 <= x <= 231 - 1
+- `-231 <= x <= 231 - 1`
 
  
 
- **Follow up:**  Could you solve it without converting the integer to a string?
+ **Follow up:** Could you solve it without converting the integer to a string?
 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 12 ms (beats 86.01%)  
-**Memory:** 12 MB (beats 75.14%)  
-**Submitted:** 2026-12-09T10:13:22.269Z  
+**Runtime:** 16 ms (beats 67.98%)  
+**Memory:** 12 MB (beats 72.18%)  
+**Submitted:** 2026-12-27T16:35:05.667Z  
 
 ```py
 class Solution(object):
@@ -61,9 +61,15 @@ class Solution(object):
         :type x: int
         :rtype: bool
         """
-        if x < 0:
-            print("False")
-        return str(x) == str(x)[::-1]
+        temp = x
+        rev = 0
+        while temp>0:
+            r = temp%10
+            temp//=10
+            rev =  rev*10 +r
+
+        return rev==x
+           
 ```
 
 ---
