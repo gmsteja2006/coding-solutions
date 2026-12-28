@@ -66,7 +66,7 @@ All three runners have the same time, so the silver medalist's time is **$7$**
 **Language:** Python  
 **Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-28T15:34:33.355Z  
+**Submitted:** 2026-12-28T15:38:40.550Z  
 
 ```py
 # cook your dish here
