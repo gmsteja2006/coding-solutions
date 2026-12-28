@@ -53,9 +53,9 @@ The only distinct value is $5$. Its first and last occurrences are at positions 
 ## Solution
 
 **Language:** Python  
-**Runtime:** 0.22 s  
+**Runtime:** 0.13 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-28T15:35:46.908Z  
+**Submitted:** 2026-12-28T15:39:25.518Z  
 
 ```py
 # cook your dish here
